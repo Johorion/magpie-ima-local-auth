@@ -1,0 +1,11 @@
+{
+  "package": "magpie-ima-local-auth",
+  "name": "ima (local client)",
+  "providers": [
+    "ima"
+  ],
+  "summary": {
+    "en": "The free DeepSeek and Tencent HY models of an ima.copilot desktop already signed in on this machine, available to magpie with no cookie pasting.",
+    "zh": "本机登录过的 ima.copilot 客户端里，DeepSeek 与腾讯 HY 的免费模型可以给 magpie 用，cookie 不必手工粘。"
+  }
+}
